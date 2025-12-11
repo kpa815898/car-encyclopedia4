@@ -212,14 +212,14 @@ const CARS = [
   {id:'porsche-911',brand:'Porsche',model:'911 Carrera',power:385,zero:4.0,price:'1억~1.6억',img:'https://picsum.photos/seed/m4/800/480'},
   {id:'tesla-model-s',brand:'Tesla',model:'Model S Plaid',power:1020,zero:2.1,price:'1.4억~2억',img:'https://picsum.photos/seed/m5/800/480'},
   {id:'toyota-supra',brand:'Toyota',model:'GR Supra',power:382,zero:4.1,price:'7천~1억',img:'https://picsum.photos/seed/m6/800/480'},
-  {id:'audi-r8',brand:'Audi',model:'R8',power:562,zero:3.4,price:'2억~3억',img:'https://picsum.photos/seed/m7/800/480'},
+  {id:'audi-r8',brand:'Audi',model:'R8',power:562,zero:3.4,price:'2억~3억',img:'https://i.namu.wiki/i/q8-Bz0yOeL8Xj4oQ4M0YIJRFF9vBiIqkXuURrg135K5fVG1NlSeeefEA2qGJgrSxTq5HFP9meVI3rdpkfz_RWQ.webp'},
   {id:'ferrari-812',brand:'Ferrari',model:'812 Superfast',power:800,zero:2.9,price:'수억',img:'https://picsum.photos/seed/m8/800/480'},
   {id:'rolls-phantom',brand:'Rolls-Royce',model:'Phantom',power:563,zero:5.3,price:'수억',img:'https://picsum.photos/seed/m9/800/480'},
   {id:'mini-cooper',brand:'Mini',model:'Cooper S',power:189,zero:6.7,price:'3천~4천',img:'https://picsum.photos/seed/m10/800/480'}
 ];
 
 const storage = {
-  get(k,d){const v=localStorage.getItem(k);return v?JSON.parse(v):d},
+  get(k,d){const v=localStorage.getItem(k);return v?JSON.parse(v):d}, 
   set(k,v){localStorage.setItem(k,JSON.stringify(v))}
 };
 
